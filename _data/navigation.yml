@@ -6,8 +6,8 @@ main:
   - title: "Research"
     url: /research/    
 
-  - title: "More About Me"
-    url: /more-about/    
+  - #title: "More About Me"
+    #url: /more-about/    
     
   - title: "Blog Posts"
     url: /year-archive/
