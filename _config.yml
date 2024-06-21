@@ -175,6 +175,9 @@ kramdown:
 
 # Collections
 collections:
+  research:
+    output: true
+    permalink: /research/:title
   teaching:
     output: true
     permalink: /:collection/:path/
