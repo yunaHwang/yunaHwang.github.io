@@ -1,7 +1,6 @@
 ---
 title: 'End-User Robot Programming'
 date: 2024-06-21
-permalink: /research/
 tags:
   - HRI
   - Robotics
