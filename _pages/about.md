@@ -14,9 +14,7 @@ redirect_from:
 
 <p align="justify">Here is my most recent <a href="https://drive.google.com/file/d/1r0Q_VZMtE0ZenyX4plVCq-cTxN-VYETZ/view?usp=sharing" target="_blank" class="link_grey">CV</a> (updated: Dec 2026).</p>
 
-***
-
-### Updates:
+<h3>Updates:</h3>
 <div markdown="1">
 * Nov 2026 - My second-author work on LLM-programming of high-level robot plans was presented at the ACM Symposium on User Interface Software and Technology (ACM UIST'26). Check out <a href="https://dl.acm.org/doi/pdf/10.1145/3830398.3830644" target="_blank" class="link_grey">our paper</a>.
 * Aug 2026 - I joined the <a href="https://wisc-rt2.github.io/" target="_blank" class="link_grey"> RT2 lab</a>! 
